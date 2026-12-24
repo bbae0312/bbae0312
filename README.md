@@ -1,24 +1,23 @@
 # Hi, I'm Jinwoo.
 
-I'm a software engineer based in the San Francisco Bay Area,
-currently working at NVIDIA as a contractor.
+I'm a software engineer based in the San Francisco Bay Area, currently working at NVIDIA as a contractor. My work includes Korean text normalization and inverse text normalization for NeMo, data validation, and engineering tools.
 
-My work includes Korean text normalization and inverse text
-normalization for NeMo, along with data validation and engineering tools.
+Outside of work, I build systems for language processing, developer infrastructure, and reliable AI execution.
 
-## Projects
+## Selected projects
 
-- **HangulCheck** — Korean text normalization and regression testing
-- **BuildScope** — Dependency-aware test selection for CMake projects
-- **LLM Inference Gateway** — Local model serving and request management
-- **AgentRuntime** — Durable workflow execution and parallel scheduling
+| Project | Focus | Technical write-up |
+| --- | --- | --- |
+| **HangulCheck** | Korean text normalization, regression evaluation, and hybrid normalization | [Case study](https://bbae0312.github.io/BaePortfolio/projects/hangulcheck/) |
+| **BuildScope** | C++ dependency graphs and CMake-aware test selection | [Case study](https://bbae0312.github.io/BaePortfolio/projects/buildscope/) |
+| **LLM Inference Gateway** | Local inference serving, admission control, fallback, and latency metrics | [Case study](https://bbae0312.github.io/BaePortfolio/projects/llm-gateway/) |
+| **AgentRuntime** | Durable DAG execution, parallel scheduling, retries, and crash recovery | [Case study](https://bbae0312.github.io/BaePortfolio/projects/agent-runtime/) |
 
-## Open Source
+## Open source
 
-Contributor to NVIDIA NeMo Text Processing.
+Contributor to NVIDIA NeMo Text Processing:
 
-- [Korean TN](https://github.com/NVIDIA/NeMo-text-processing/pull/457)
-- [Korean ITN](https://github.com/NVIDIA/NeMo-text-processing/pull/397)
+- [Korean text normalization (TN)](https://github.com/NVIDIA/NeMo-text-processing/pull/457)
+- [Korean inverse text normalization (ITN)](https://github.com/NVIDIA/NeMo-text-processing/pull/397)
 
-[Portfolio](https://bbae0312.github.io/BaePortfolio/) ·
-[LinkedIn](https://www.linkedin.com/in/jinwoobae0312/)
+[Portfolio](https://bbae0312.github.io/BaePortfolio/) · [LinkedIn](https://www.linkedin.com/in/jinwoobae0312/)
