@@ -8,10 +8,10 @@ Outside of work, I build systems for language processing, developer infrastructu
 
 | Project | Focus | Technical write-up |
 | --- | --- | --- |
-| **HangulCheck** | Korean text normalization, regression evaluation, and hybrid normalization | [Case study](https://bbae0312.github.io/BaePortfolio/projects/hangulcheck/) |
-| **BuildScope** | C++ dependency graphs and CMake-aware test selection | [Case study](https://bbae0312.github.io/BaePortfolio/projects/buildscope/) |
-| **LLM Inference Gateway** | Local inference serving, admission control, fallback, and latency metrics | [Case study](https://bbae0312.github.io/BaePortfolio/projects/llm-gateway/) |
-| **AgentRuntime** | Durable DAG execution, parallel scheduling, retries, and crash recovery | [Case study](https://bbae0312.github.io/BaePortfolio/projects/agent-runtime/) |
+| [HangulCheck](https://github.com/bbae0312/HangulCheck) | Korean text normalization, regression evaluation, and hybrid normalization | [Case study](https://bbae0312.github.io/BaePortfolio/projects/hangulcheck/) |
+| [BuildScope](https://github.com/bbae0312/BuildScope) | C++ dependency graphs and CMake-aware test selection | [Case study](https://bbae0312.github.io/BaePortfolio/projects/buildscope/) |
+| [LLM Inference Gateway](https://github.com/bbae0312/LLM-Inference-Gateway) | Local inference serving, admission control, fallback, and latency metrics | [Case study](https://bbae0312.github.io/BaePortfolio/projects/llm-gateway/) |
+| [AgentRuntime](https://github.com/bbae0312/AgentRuntime) | Durable DAG execution, parallel scheduling, retries, and crash recovery | [Case study](https://bbae0312.github.io/BaePortfolio/projects/agent-runtime/) |
 
 ## Open source
 
